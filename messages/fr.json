@@ -1,0 +1,207 @@
+{
+  "nav": {
+    "features": "Fonctionnalités",
+    "howItWorks": "Comment ça marche",
+    "pricing": "Tarifs",
+    "contact": "Contact",
+    "demo": "Réserver une démo",
+    "login": "Se connecter"
+  },
+  "hero": {
+    "badge": "Gestion des incidents HSE",
+    "title": "Transformez chaque incident en",
+    "titleHighlight": "lieu de travail plus sûr",
+    "subtitle": "Riskless aide les équipes HSE à déclarer, suivre et analyser les incidents en entreprise — avec des tableaux de bord en temps réel, l'analyse Pyramide de Bird et le suivi automatique des plans d'action.",
+    "ctaPrimary": "Commencer gratuitement",
+    "ctaSecondary": "Voir la démo",
+    "trustLabel": "Approuvé par les professionnels HSE"
+  },
+  "features": {
+    "badge": "Tout ce dont vous avez besoin",
+    "title": "Une plateforme, une couverture HSE complète",
+    "subtitle": "De la première déclaration jusqu'à la clôture — Riskless donne à votre équipe tous les outils pour gérer les incidents avec rigueur et efficacité.",
+    "items": [
+      {
+        "title": "Déclaration d'incidents",
+        "desc": "Déclarez tout évènement en moins de deux minutes. Gravité, lieu, témoins, photos — tout est capturé depuis n'importe quel appareil."
+      },
+      {
+        "title": "Tableau de bord temps réel",
+        "desc": "TF, TG, jours sans accident, incidents ouverts — vos KPIs de sécurité en un coup d'œil, mis à jour automatiquement."
+      },
+      {
+        "title": "Pyramide de Bird",
+        "desc": "Visualisez votre pyramide d'incidents et comparez les comptages réels au ratio théorique de Bird 1:10:30:600 pour détecter la sous-déclaration."
+      },
+      {
+        "title": "Plans d'action",
+        "desc": "Assignez des actions correctives, définissez des échéances et suivez l'avancement. Les plans en retard sont signalés automatiquement."
+      },
+      {
+        "title": "Veille réglementaire",
+        "desc": "Ne manquez plus jamais une échéance de conformité. Suivez les textes réglementaires et recevez des alertes avant les dates limites."
+      },
+      {
+        "title": "Croix de sécurité",
+        "desc": "Un calendrier visuel du statut de sécurité du mois — jours verts pour zéro incident, jours colorés selon la gravité des évènements."
+      }
+    ]
+  },
+  "howItWorks": {
+    "badge": "Processus simple",
+    "title": "Opérationnel en quelques minutes",
+    "subtitle": "Pas de configuration complexe. Votre équipe peut commencer à déclarer des incidents dès le premier jour.",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Déclarer",
+        "desc": "N'importe quel membre de l'équipe peut signaler un incident en quelques secondes — depuis le terrain, sur n'importe quel appareil. Gravité, lieu, description et photos dans un seul formulaire."
+      },
+      {
+        "step": "02",
+        "title": "Analyser",
+        "desc": "Votre tableau de bord se met à jour instantanément. Suivez les tendances, comparez les mois, identifiez les zones à risque et surveillez votre ratio Pyramide de Bird."
+      },
+      {
+        "step": "03",
+        "title": "Agir",
+        "desc": "Créez des plans d'action correctifs, assignez des responsables et des échéances. Riskless assure le suivi automatiquement et vous alerte quand des actions sont en retard."
+      }
+    ]
+  },
+  "stats": {
+    "title": "Conçu pour les équipes qui prennent la sécurité au sérieux",
+    "items": [
+      { "value": "2 min", "label": "Temps moyen de déclaration" },
+      { "value": "100%", "label": "Traçabilité audit-ready" },
+      { "value": "−40%", "label": "Temps consacré au reporting" },
+      { "value": "Temps réel", "label": "Mise à jour du tableau de bord" }
+    ]
+  },
+  "demo": {
+    "badge": "Voir en action",
+    "title": "Un tableau de bord que votre équipe utilisera vraiment",
+    "subtitle": "Propre, rapide et conçu pour une utilisation quotidienne sur ordinateur et tablette. Aucune formation requise.",
+    "tabs": ["Tableau de bord", "Liste des incidents", "Pyramide de Bird", "Plans d'action"]
+  },
+  "pricing": {
+    "badge": "Tarifs transparents",
+    "title": "Des formules qui évoluent avec votre équipe",
+    "subtitle": "Aucun frais caché. Résiliation à tout moment.",
+    "monthly": "Mensuel",
+    "annual": "Annuel",
+    "annualSave": "Économisez 20%",
+    "popular": "Le plus populaire",
+    "ctaStart": "Commencer",
+    "ctaContact": "Contacter les ventes",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "49",
+        "priceAnnual": "39",
+        "desc": "Idéal pour les petites équipes qui commencent le suivi HSE.",
+        "features": [
+          "Jusqu'à 5 utilisateurs",
+          "Incidents illimités",
+          "Tableau de bord & KPIs",
+          "Plans d'action",
+          "Support par email"
+        ]
+      },
+      {
+        "name": "Professional",
+        "price": "149",
+        "priceAnnual": "119",
+        "desc": "Pour les entreprises en croissance qui ont besoin d'analyses avancées et d'outils de conformité.",
+        "features": [
+          "Jusqu'à 25 utilisateurs",
+          "Tout de Starter",
+          "Analyse Pyramide de Bird",
+          "Veille réglementaire",
+          "Croix de sécurité",
+          "Export CSV",
+          "Support prioritaire"
+        ],
+        "popular": true
+      },
+      {
+        "name": "Enterprise",
+        "price": "Sur mesure",
+        "priceAnnual": "Sur mesure",
+        "desc": "Pour les grandes organisations avec des exigences HSE complexes.",
+        "features": [
+          "Utilisateurs illimités",
+          "Tout de Professional",
+          "Gestion multi-sites",
+          "SSO & rôles personnalisés",
+          "Accès API",
+          "Onboarding dédié",
+          "Garantie SLA"
+        ]
+      }
+    ]
+  },
+  "testimonials": {
+    "badge": "Ce que disent les équipes",
+    "title": "Les professionnels HSE adorent Riskless",
+    "items": [
+      {
+        "quote": "On est passé des tableaux Excel à un processus HSE 100% numérique en une semaine. La Pyramide de Bird a à elle seule justifié le changement.",
+        "name": "Marie L.",
+        "role": "Responsable HSE",
+        "company": "Groupe industriel"
+      },
+      {
+        "quote": "Le suivi des plans d'action prenait des heures chaque semaine. Avec Riskless c'est automatisé — j'interviens uniquement quand quelque chose est en retard.",
+        "name": "Thomas R.",
+        "role": "Chargé de sécurité",
+        "company": "Construction & BTP"
+      },
+      {
+        "quote": "Le tableau de bord est exactement ce qu'on présente à la direction chaque mois. Propre, crédible et toujours à jour.",
+        "name": "Sophie M.",
+        "role": "Directrice HSE",
+        "company": "Industrie manufacturière"
+      }
+    ]
+  },
+  "contact": {
+    "badge": "Nous contacter",
+    "title": "Prêt à rendre votre lieu de travail plus sûr ?",
+    "subtitle": "Réservez une démo de 30 minutes avec notre équipe ou envoyez-nous un message. Nous répondons sous 24 heures.",
+    "form": {
+      "name": "Nom complet",
+      "company": "Entreprise",
+      "email": "Email professionnel",
+      "employees": "Nombre de salariés",
+      "message": "Décrivez vos enjeux HSE",
+      "submit": "Envoyer le message",
+      "sending": "Envoi en cours…",
+      "success": "Message envoyé ! Nous revenons vers vous rapidement.",
+      "employeesOptions": ["1–10", "11–50", "51–200", "201–1000", "1000+"]
+    },
+    "info": [
+      { "label": "Délai de réponse", "value": "Sous 24 heures" },
+      { "label": "Durée de la démo", "value": "30 minutes" },
+      { "label": "Sans engagement", "value": "Essai gratuit inclus" }
+    ]
+  },
+  "footer": {
+    "tagline": "Rendre les lieux de travail plus sûrs, un incident à la fois.",
+    "product": "Produit",
+    "company": "Entreprise",
+    "legal": "Légal",
+    "links": {
+      "features": "Fonctionnalités",
+      "pricing": "Tarifs",
+      "changelog": "Changelog",
+      "about": "À propos",
+      "blog": "Blog",
+      "careers": "Recrutement",
+      "privacy": "Politique de confidentialité",
+      "terms": "Conditions d'utilisation",
+      "security": "Sécurité"
+    },
+    "rights": "Tous droits réservés."
+  }
+}

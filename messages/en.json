@@ -1,0 +1,207 @@
+{
+  "nav": {
+    "features": "Features",
+    "howItWorks": "How it works",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "demo": "Book a demo",
+    "login": "Log in"
+  },
+  "hero": {
+    "badge": "HSE Incident Management",
+    "title": "Turn every incident into a",
+    "titleHighlight": "safer tomorrow",
+    "subtitle": "Riskless helps HSE teams declare, track and analyse workplace incidents — with real-time dashboards, Bird's Triangle analysis and automatic action-plan follow-up.",
+    "ctaPrimary": "Start for free",
+    "ctaSecondary": "Watch demo",
+    "trustLabel": "Trusted by HSE professionals"
+  },
+  "features": {
+    "badge": "Everything you need",
+    "title": "One platform, complete HSE coverage",
+    "subtitle": "From the first declaration to closure — Riskless gives your team every tool to manage incidents with rigour and efficiency.",
+    "items": [
+      {
+        "title": "Incident declaration",
+        "desc": "Declare any event in under two minutes. Severity, location, witnesses, photos — everything captured from any device."
+      },
+      {
+        "title": "Real-time dashboard",
+        "desc": "TF, TG, days without accident, open incidents — your safety KPIs at a glance, updated automatically."
+      },
+      {
+        "title": "Bird's Triangle",
+        "desc": "Visualise your incident pyramid and compare actual counts to the theoretical 1:10:30:600 Bird ratio to spot under-reporting."
+      },
+      {
+        "title": "Action plans",
+        "desc": "Assign corrective actions, set deadlines and track progress. Overdue plans are flagged automatically."
+      },
+      {
+        "title": "Regulatory watch",
+        "desc": "Never miss a compliance deadline. Track regulatory texts and get alerts before due dates arrive."
+      },
+      {
+        "title": "Safety cross",
+        "desc": "A visual calendar of your month's safety status — green days for zero incidents, coloured days for events."
+      }
+    ]
+  },
+  "howItWorks": {
+    "badge": "Simple process",
+    "title": "Up and running in minutes",
+    "subtitle": "No complex setup. Your team can start declaring incidents on day one.",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Declare",
+        "desc": "Any team member can report an incident in seconds — from the field, on any device. Severity, location, description and photos all in one form."
+      },
+      {
+        "step": "02",
+        "title": "Analyse",
+        "desc": "Your dashboard updates instantly. Track trends, compare months, identify high-risk locations and monitor your Bird Triangle ratio."
+      },
+      {
+        "step": "03",
+        "title": "Act",
+        "desc": "Create corrective action plans, assign owners and deadlines. Riskless follows up automatically and alerts you when actions are overdue."
+      }
+    ]
+  },
+  "stats": {
+    "title": "Built for teams that take safety seriously",
+    "items": [
+      { "value": "2 min", "label": "Average declaration time" },
+      { "value": "100%", "label": "Audit-ready traceability" },
+      { "value": "−40%", "label": "Time spent on reporting" },
+      { "value": "Real-time", "label": "KPI dashboard updates" }
+    ]
+  },
+  "demo": {
+    "badge": "See it in action",
+    "title": "A dashboard your team will actually use",
+    "subtitle": "Clean, fast and built for daily use on desktop and tablet. No training required.",
+    "tabs": ["Dashboard", "Incident list", "Bird's Triangle", "Action plans"]
+  },
+  "pricing": {
+    "badge": "Transparent pricing",
+    "title": "Plans that grow with your team",
+    "subtitle": "No hidden fees. Cancel anytime.",
+    "monthly": "Monthly",
+    "annual": "Annual",
+    "annualSave": "Save 20%",
+    "popular": "Most popular",
+    "ctaStart": "Get started",
+    "ctaContact": "Contact sales",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "49",
+        "priceAnnual": "39",
+        "desc": "Perfect for small teams getting started with HSE tracking.",
+        "features": [
+          "Up to 5 users",
+          "Unlimited incidents",
+          "Dashboard & KPIs",
+          "Action plans",
+          "Email support"
+        ]
+      },
+      {
+        "name": "Professional",
+        "price": "149",
+        "priceAnnual": "119",
+        "desc": "For growing companies that need advanced analysis and compliance tools.",
+        "features": [
+          "Up to 25 users",
+          "Everything in Starter",
+          "Bird's Triangle analysis",
+          "Regulatory watch",
+          "Safety cross calendar",
+          "CSV export",
+          "Priority support"
+        ],
+        "popular": true
+      },
+      {
+        "name": "Enterprise",
+        "price": "Custom",
+        "priceAnnual": "Custom",
+        "desc": "For large organisations with complex HSE requirements.",
+        "features": [
+          "Unlimited users",
+          "Everything in Professional",
+          "Multi-site management",
+          "SSO & custom roles",
+          "API access",
+          "Dedicated onboarding",
+          "SLA guarantee"
+        ]
+      }
+    ]
+  },
+  "testimonials": {
+    "badge": "What teams say",
+    "title": "HSE professionals love Riskless",
+    "items": [
+      {
+        "quote": "We went from Excel spreadsheets to a fully digital HSE process in one week. The Bird's Triangle alone justified the switch.",
+        "name": "Marie L.",
+        "role": "HSE Manager",
+        "company": "Industrial Group"
+      },
+      {
+        "quote": "Action plan tracking used to take hours every week. With Riskless it's automated — I only intervene when something is overdue.",
+        "name": "Thomas R.",
+        "role": "Safety Officer",
+        "company": "Construction & BTP"
+      },
+      {
+        "quote": "The dashboard is exactly what we present to management every month. Clean, credible and always up to date.",
+        "name": "Sophie M.",
+        "role": "HSE Director",
+        "company": "Manufacturing"
+      }
+    ]
+  },
+  "contact": {
+    "badge": "Get in touch",
+    "title": "Ready to make your workplace safer?",
+    "subtitle": "Book a 30-minute demo with our team or send us a message. We'll get back to you within 24 hours.",
+    "form": {
+      "name": "Full name",
+      "company": "Company",
+      "email": "Work email",
+      "employees": "Number of employees",
+      "message": "Tell us about your HSE challenges",
+      "submit": "Send message",
+      "sending": "Sending…",
+      "success": "Message sent! We'll be in touch shortly.",
+      "employeesOptions": ["1–10", "11–50", "51–200", "201–1000", "1000+"]
+    },
+    "info": [
+      { "label": "Response time", "value": "Within 24 hours" },
+      { "label": "Demo duration", "value": "30 minutes" },
+      { "label": "No commitment", "value": "Free trial included" }
+    ]
+  },
+  "footer": {
+    "tagline": "Making workplaces safer, one incident at a time.",
+    "product": "Product",
+    "company": "Company",
+    "legal": "Legal",
+    "links": {
+      "features": "Features",
+      "pricing": "Pricing",
+      "changelog": "Changelog",
+      "about": "About",
+      "blog": "Blog",
+      "careers": "Careers",
+      "privacy": "Privacy policy",
+      "terms": "Terms of service",
+      "security": "Security"
+    },
+    "rights": "All rights reserved."
+  }
+}
