@@ -1,9 +1,13 @@
 import type { Metadata } from "next";
 import { NextIntlClientProvider } from "next-intl";
-import { getMessages } from "next-intl/server";
+import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import "../globals.css";
+
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
 
 export const metadata: Metadata = {
   title: "Riskless — HSE Incident Management",
@@ -22,6 +26,9 @@ export default async function LocaleLayout({ children, params }: Props) {
   if (!routing.locales.includes(locale as "en" | "fr")) {
     notFound();
   }
+
+  // Required for static export — tells next-intl to skip headers()
+  setRequestLocale(locale);
 
   const messages = await getMessages();
 
