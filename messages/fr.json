@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "title": "Riskless — logiciel HSE : incidents, risques professionnels, DUER",
+    "description": "Déclarez et suivez les incidents, calculez TF et TG, évaluez les risques professionnels et éditez votre DUER. Démo Windows gratuite."
+  },
+  "nav": {
+    "features": "Fonctionnalités",
+    "howItWorks": "Comment ça marche",
+    "pricing": "Tarifs",
+    "contact": "Contact",
+    "demo": "Demander une démo",
+    "login": "Se connecter"
+  },
+  "hero": {
+    "badge": "Logiciel HSE — incidents, risques, conformité",
+    "title": "Transformez chaque incident en",
+    "titleHighlight": "lieu de travail plus sûr",
+    "subtitle": "Riskless aide les équipes HSE à déclarer, analyser et clôturer les incidents, à évaluer les risques professionnels et à tenir leur DUER à jour — avec les indicateurs TF et TG, la pyramide de Bird et le suivi des plans d'action.",
+    "ctaOnline": "Essayer la démo en ligne",
+    "ctaDownload": "Télécharger la démo Windows",
+    "ctaContact": "Nous contacter",
+    "demoNote": "Démo gratuite, sans inscription, avec des données fictives.",
+    "trust": [
+      "Checklist d'audit ISO 45001",
+      "Une base de données par entreprise",
+      "Déclaration possible hors connexion"
+    ]
+  },
+  "features": {
+    "badge": "Ce que fait l'application",
+    "title": "Du terrain au document unique, au même endroit",
+    "subtitle": "De la première déclaration jusqu'à la clôture, puis jusqu'à l'évaluation des risques : chaque module ci-dessous est disponible dans l'application et dans la démo.",
+    "items": [
+      {
+        "title": "Déclaration et suivi des incidents",
+        "desc": "Gravité, lieu, photos, QQOQCCP, 5 pourquoi et arbre des causes. Statuts Ouvert → En cours → En validation → Clos, avec un contrôle de complétude avant la clôture."
+      },
+      {
+        "title": "Tableau de bord TF / TG",
+        "desc": "Taux de fréquence et de gravité calculés sur vos heures travaillées, jours perdus, évolution mensuelle et alertes sur les incidents récents non traités."
+      },
+      {
+        "title": "Pyramide de Bird",
+        "desc": "Vos incidents classés par niveau et comparés au ratio théorique 1:10:30:600, pour repérer une sous-déclaration des presque-incidents."
+      },
+      {
+        "title": "Plans d'action",
+        "desc": "Actions correctives avec responsable et échéance, créées en un clic depuis les 5 pourquoi. Les actions en retard ressortent d'elles-mêmes."
+      },
+      {
+        "title": "Risques professionnels et DUER",
+        "desc": "Cotation probabilité × gravité sur une grille que vous adaptez, risques regroupés par famille, processus et unité de travail, document unique exporté en PDF."
+      },
+      {
+        "title": "CERFA AT/MP et rapports",
+        "desc": "Déclaration d'accident du travail pré-remplie depuis l'incident, fiche incident et rapport mensuel HSE exportés en PDF."
+      },
+      {
+        "title": "QR codes terrain",
+        "desc": "Un QR code par emplacement : en le scannant, le formulaire de déclaration se remplit avec le lieu et l'équipement."
+      },
+      {
+        "title": "Veille réglementaire",
+        "desc": "Suivi des textes applicables et de leurs échéances de mise en conformité, plus les actualités santé-sécurité de travail-emploi.gouv.fr et service-public.fr."
+      },
+      {
+        "title": "Paramétrage ISO de l'entreprise",
+        "desc": "Périmètre ISO (45001, 14001…), découpage en BU et bâtiments, SWOT, parties intéressées, tortue de Crosby et audits avec checklist ISO 45001."
+      }
+    ]
+  },
+  "howItWorks": {
+    "badge": "Au quotidien",
+    "title": "Déclarer, analyser, agir",
+    "subtitle": "Le même circuit pour chaque évènement, du signalement à la clôture.",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Déclarer",
+        "desc": "Un membre de l'équipe signale l'évènement depuis l'application Windows ou le navigateur, ou en scannant le QR code de l'emplacement. Sans réseau, la déclaration part dès le retour de la connexion."
+      },
+      {
+        "step": "02",
+        "title": "Analyser",
+        "desc": "QQOQCCP, 5 pourquoi et arbre des causes. Le tableau de bord, la pyramide de Bird et les indicateurs TF / TG se mettent à jour avec chaque déclaration."
+      },
+      {
+        "step": "03",
+        "title": "Agir",
+        "desc": "Les actions correctives sont attribuées avec une échéance et suivies jusqu'à la clôture de l'incident. Le CERFA AT/MP et le rapport mensuel sortent en PDF."
+      }
+    ]
+  },
+  "stats": {
+    "title": "Concrètement",
+    "items": [
+      { "value": "6", "label": "rôles, de l'administrateur au visiteur médical, chacun avec ses droits" },
+      { "value": "1", "label": "base de données distincte pour chaque entreprise cliente" },
+      { "value": "4", "label": "documents PDF : DUER, CERFA AT/MP, fiche incident, rapport mensuel" },
+      { "value": "Hors ligne", "label": "les déclarations sont mises en attente puis envoyées au retour du réseau" }
+    ]
+  },
+  "demo": {
+    "badge": "Aperçu",
+    "title": "Les écrans que votre équipe utilisera",
+    "subtitle": "Application Windows et navigateur web. Aperçu illustratif ci-dessous ; la démo contient la vraie application avec des données fictives.",
+    "tabs": ["Tableau de bord", "Liste des incidents", "Pyramide de Bird", "Plans d'action"],
+    "preview": "Riskless — aperçu"
+  },
+  "pricing": {
+    "badge": "Tarifs",
+    "title": "Une formule selon la taille de votre équipe",
+    "subtitle": "Toutes les formules donnent accès à l'application complète. Elles diffèrent par le nombre d'utilisateurs et l'accompagnement.",
+    "monthly": "Mensuel",
+    "annual": "Annuel",
+    "annualSave": "−20 %",
+    "perMonth": "/mois",
+    "currency": "{price} €",
+    "popular": "Recommandé",
+    "ctaStart": "Demander un accès",
+    "ctaContact": "Nous contacter",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "49",
+        "priceAnnual": "39",
+        "desc": "Pour démarrer le suivi HSE d'un site.",
+        "features": [
+          "Jusqu'à 5 utilisateurs",
+          "Toute l'application : incidents, risques, DUER, actions",
+          "Une base de données dédiée",
+          "Support par e-mail"
+        ]
+      },
+      {
+        "name": "Professional",
+        "price": "149",
+        "priceAnnual": "119",
+        "desc": "Pour les équipes réparties sur plusieurs services ou bâtiments.",
+        "features": [
+          "Jusqu'à 25 utilisateurs",
+          "Tout de Starter",
+          "Support prioritaire"
+        ],
+        "popular": true
+      },
+      {
+        "name": "Enterprise",
+        "price": "Sur mesure",
+        "priceAnnual": "Sur mesure",
+        "custom": true,
+        "desc": "Pour les organisations aux besoins spécifiques.",
+        "features": [
+          "Utilisateurs illimités",
+          "Tout de Professional",
+          "Accompagnement à la mise en place",
+          "Conditions adaptées à votre organisation"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "badge": "Nous contacter",
+    "title": "Parlons de vos enjeux HSE",
+    "subtitle": "Une question, une démo commentée, une offre adaptée : écrivez-nous.",
+    "form": {
+      "name": "Nom complet",
+      "company": "Entreprise",
+      "email": "E-mail professionnel",
+      "employees": "Nombre de salariés",
+      "message": "Décrivez vos enjeux HSE",
+      "submit": "Préparer l'e-mail",
+      "note": "Le bouton ouvre votre messagerie avec le message prêt à envoyer. Rien n'est enregistré sur ce site.",
+      "success": "Votre messagerie s'ouvre avec le message prêt à envoyer.",
+      "fallback": "Rien ne s'est ouvert ? Écrivez directement à",
+      "again": "Modifier le message",
+      "subject": "Demande d'information Riskless — {company}",
+      "employeesOptions": ["1–10", "11–50", "51–200", "201–1000", "1000+"]
+    },
+    "pending": {
+      "title": "Écrivez-nous",
+      "text": "L'adresse de contact sera bientôt indiquée ici. En attendant, la démo Windows vous permet de découvrir toute l'application.",
+      "download": "Télécharger la démo Windows"
+    },
+    "info": {
+      "email": { "label": "Contact", "value": "Par e-mail, directement avec l'équipe" },
+      "download": { "label": "Démo Windows", "value": "Gratuite, sans inscription, données fictives" },
+      "online": { "label": "Démo en ligne", "value": "Votre propre copie pendant 2 heures" }
+    }
+  },
+  "footer": {
+    "tagline": "Rendre les lieux de travail plus sûrs, un incident à la fois.",
+    "product": "Produit",
+    "resources": "Démo et contact",
+    "links": {
+      "features": "Fonctionnalités",
+      "pricing": "Tarifs",
+      "changelog": "Nouveautés",
+      "download": "Télécharger la démo Windows",
+      "online": "Démo en ligne",
+      "contact": "Contact"
+    },
+    "rights": "Tous droits réservés.",
+    "builtFor": "Conçu pour les professionnels HSE"
+  }
+}
