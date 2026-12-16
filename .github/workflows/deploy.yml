@@ -1,9 +1,10 @@
 name: Deploy Next.js site to Pages
 
 on:
-  # Déploie à chaque push sur master (seule branche du dépôt)
+  # Déploie à chaque push sur la branche principale (main sur RisklessApp, master sur l'ancien dépôt)
   push:
     branches:
+      - main
       - master
 
   # Allows you to run this workflow manually from the Actions tab
