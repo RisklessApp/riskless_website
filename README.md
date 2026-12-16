@@ -30,3 +30,10 @@ La démo Windows pointe vers la dernière version publiée du dépôt public `ri
 
 Le site ne décrit que ce que l'application fait réellement. Avant d'ajouter une fonctionnalité,
 un chiffre ou un témoignage, vérifier qu'il existe (application, démo, clients réels).
+
+## Pages légales
+
+`/fr/mentions-legales/` et `/fr/confidentialite/` lisent l'identité de l'éditeur dans `lib/legal.ts`.
+Tant qu'un champ obligatoire (ou `CONTACT_EMAIL`) est vide, elles affichent « [à compléter] », ne sont
+pas indexées et le pied de page ne les propose pas. La politique de confidentialité ne couvre que le
+site vitrine (aucun cookie, aucune ressource tierce, police auto-hébergée par `next/font`).

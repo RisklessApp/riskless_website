@@ -1,6 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useState, useEffect } from "react";
 import { Shield, Menu, X } from "lucide-react";
@@ -45,8 +46,8 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <a
-            href={`/${locale}`}
+          <Link
+            href={`/${locale}/`}
             className="flex items-center gap-2 font-bold text-xl text-primary"
           >
             <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
@@ -55,7 +56,7 @@ export default function Navbar() {
             <span className={scrolled ? "text-primary" : "text-white"}>
               Riskless
             </span>
-          </a>
+          </Link>
 
           {/* Desktop nav */}
           <nav className="hidden md:flex items-center gap-8">

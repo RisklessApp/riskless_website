@@ -198,7 +198,9 @@
       "changelog": "Nouveautés",
       "download": "Télécharger la démo Windows",
       "online": "Démo en ligne",
-      "contact": "Contact"
+      "contact": "Contact",
+      "legalNotice": "Mentions légales",
+      "privacy": "Confidentialité"
     },
     "rights": "Tous droits réservés.",
     "builtFor": "Conçu pour les professionnels HSE"

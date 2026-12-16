@@ -198,7 +198,9 @@
       "changelog": "What's new",
       "download": "Download the Windows demo",
       "online": "Online demo",
-      "contact": "Contact"
+      "contact": "Contact",
+      "legalNotice": "Legal notice",
+      "privacy": "Privacy"
     },
     "rights": "All rights reserved.",
     "builtFor": "Built for HSE professionals"
