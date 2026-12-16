@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Riskless — site vitrine
 
-## Getting Started
-
-First, run the development server:
+Site statique Next.js (export dans `out/`), en français et en anglais (`messages/fr.json`, `messages/en.json`).
+Publié sur GitHub Pages par `.github/workflows/deploy.yml` à chaque push sur `master`.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm ci
+npm run dev     # http://localhost:3000/fr
+npm run lint
+npm run build   # → out/
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Réglages
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Lus au moment du build (`lib/site.ts`). En production, ce sont des **variables du dépôt GitHub**
+(Settings → Secrets and variables → Actions → onglet *Variables*), reprises par le workflow.
+En local : `NEXT_PUBLIC_…=… npm run build`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Variable GitHub | Variable de build | Effet si vide | Effet si renseignée |
+|---|---|---|---|
+| `APP_URL` | `NEXT_PUBLIC_APP_URL` | « Se connecter » et la démo en ligne masqués ; le bouton principal propose la démo Windows | « Se connecter » et « Essayer la démo en ligne » mènent à l'application (l'écran de connexion propose la démo) |
+| `CONTACT_EMAIL` | `NEXT_PUBLIC_CONTACT_EMAIL` | Le formulaire est remplacé par « Écrivez-nous » (sans adresse) et un lien vers la démo Windows | Le formulaire ouvre la messagerie du visiteur avec le message prérempli (`mailto:`) ; rien n'est envoyé ni stocké par le site |
 
-## Learn More
+Après modification d'une variable, relancer le workflow (onglet *Actions* → *Run workflow*) :
+les valeurs sont figées dans le site au moment du build.
 
-To learn more about Next.js, take a look at the following resources:
+La démo Windows pointe vers la dernière version publiée du dépôt public `riskless-releases`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Contenu
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Le site ne décrit que ce que l'application fait réellement. Avant d'ajouter une fonctionnalité,
+un chiffre ou un témoignage, vérifier qu'il existe (application, démo, clients réels).

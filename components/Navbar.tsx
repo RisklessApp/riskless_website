@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { usePathname, useRouter } from "next/navigation";
 import { useState, useEffect } from "react";
 import { Shield, Menu, X } from "lucide-react";
+import { APP_URL } from "@/lib/site";
 
 export default function Navbar() {
   const t = useTranslations("nav");
@@ -83,14 +84,16 @@ export default function Navbar() {
             >
               {locale === "en" ? "FR" : "EN"}
             </button>
-            <a
-              href="#contact"
-              className={`text-sm font-medium transition-colors ${
-                scrolled ? "text-slate-700 hover:text-primary" : "text-white/80"
-              }`}
-            >
-              {t("login")}
-            </a>
+            {APP_URL && (
+              <a
+                href={APP_URL}
+                className={`text-sm font-medium transition-colors ${
+                  scrolled ? "text-slate-700 hover:text-primary" : "text-white/80"
+                }`}
+              >
+                {t("login")}
+              </a>
+            )}
             <a
               href="#contact"
               className="bg-secondary text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-secondary-dark transition-colors"
@@ -131,6 +134,14 @@ export default function Navbar() {
             >
               {locale === "en" ? "Français" : "English"}
             </button>
+            {APP_URL && (
+              <a
+                href={APP_URL}
+                className="text-sm font-medium text-slate-700 hover:text-primary"
+              >
+                {t("login")}
+              </a>
+            )}
             <a
               href="#contact"
               className="flex-1 bg-secondary text-white text-sm font-semibold px-4 py-2 rounded-lg text-center"

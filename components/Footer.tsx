@@ -2,6 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { Shield } from "lucide-react";
+import { APP_URL, DEMO_DOWNLOAD_URL, RELEASES_URL } from "@/lib/site";
 
 export default function Footer() {
   const t = useTranslations("footer");
@@ -14,23 +15,15 @@ export default function Footer() {
       links: [
         { label: t("links.features"), href: "#features" },
         { label: t("links.pricing"), href: "#pricing" },
-        { label: t("links.changelog"), href: "#" },
+        { label: t("links.changelog"), href: RELEASES_URL },
       ],
     },
     {
-      title: t("company"),
+      title: t("resources"),
       links: [
-        { label: t("links.about"), href: "#" },
-        { label: t("links.blog"), href: "#" },
-        { label: t("links.careers"), href: "#" },
-      ],
-    },
-    {
-      title: t("legal"),
-      links: [
-        { label: t("links.privacy"), href: "#" },
-        { label: t("links.terms"), href: "#" },
-        { label: t("links.security"), href: "#" },
+        { label: t("links.download"), href: DEMO_DOWNLOAD_URL },
+        ...(APP_URL ? [{ label: t("links.online"), href: APP_URL }] : []),
+        { label: t("links.contact"), href: "#contact" },
       ],
     },
   ];
@@ -38,7 +31,7 @@ export default function Footer() {
   return (
     <footer className="bg-slate-900 text-white py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid md:grid-cols-4 gap-12 mb-12">
+        <div className="grid md:grid-cols-3 gap-12 mb-12">
           {/* Brand */}
           <div>
             <div className="flex items-center gap-2 font-bold text-xl mb-4">
@@ -78,7 +71,7 @@ export default function Footer() {
           </p>
           <div className="flex items-center gap-1 text-slate-500 text-sm">
             <Shield className="w-3.5 h-3.5 text-secondary" />
-            Built for HSE professionals
+            {t("builtFor")}
           </div>
         </div>
       </div>

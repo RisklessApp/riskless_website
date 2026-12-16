@@ -8,6 +8,7 @@ import {
   TriangleAlert,
   CheckSquare,
 } from "lucide-react";
+import { appHost } from "@/lib/site";
 
 const TAB_ICONS = [LayoutDashboard, ClipboardList, TriangleAlert, CheckSquare];
 
@@ -172,7 +173,7 @@ export default function Demo() {
               <div className="w-3 h-3 rounded-full bg-green-500" />
             </div>
             <div className="flex-1 bg-slate-700 rounded-md h-6 flex items-center px-3">
-              <span className="text-slate-400 text-xs">app.riskless.io</span>
+              <span className="text-slate-400 text-xs">{appHost() ?? t("preview")}</span>
             </div>
           </div>
 

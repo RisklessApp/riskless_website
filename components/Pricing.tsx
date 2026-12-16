@@ -11,6 +11,7 @@ type Plan = {
   desc: string;
   features: string[];
   popular?: boolean;
+  custom?: boolean;
 };
 
 export default function Pricing() {
@@ -89,7 +90,7 @@ export default function Pricing() {
               </div>
 
               <div className="mb-6">
-                {plan.price === "Custom" || plan.price === "Sur mesure" ? (
+                {plan.custom ? (
                   <p
                     className={`text-3xl font-black ${
                       plan.popular ? "text-white" : "text-primary"
@@ -104,14 +105,14 @@ export default function Pricing() {
                         plan.popular ? "text-white" : "text-primary"
                       }`}
                     >
-                      €{annual ? plan.priceAnnual : plan.price}
+                      {t("currency", { price: annual ? plan.priceAnnual : plan.price })}
                     </span>
                     <span
                       className={`text-sm mb-1.5 ${
                         plan.popular ? "text-white/60" : "text-muted"
                       }`}
                     >
-                      /mo
+                      {t("perMonth")}
                     </span>
                   </div>
                 )}
@@ -141,12 +142,12 @@ export default function Pricing() {
                 className={`block text-center font-semibold py-3 rounded-xl transition-all text-sm ${
                   plan.popular
                     ? "bg-secondary hover:bg-secondary-dark text-white"
-                    : plan.name === "Enterprise" || plan.name === "Enterprise"
+                    : plan.custom
                     ? "border-2 border-primary text-primary hover:bg-primary hover:text-white"
                     : "bg-primary text-white hover:bg-primary-dark"
                 }`}
               >
-                {plan.price === "Custom" || plan.price === "Sur mesure"
+                {plan.custom
                   ? t("ctaContact")
                   : t("ctaStart")}
               </a>

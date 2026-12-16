@@ -1,16 +1,21 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { ArrowRight, Play, CheckCircle2, TrendingDown, AlertTriangle, Shield } from "lucide-react";
+import { ArrowRight, Download, CheckCircle2, TrendingDown, AlertTriangle, Shield, Mail } from "lucide-react";
+import { APP_URL, DEMO_DOWNLOAD_URL } from "@/lib/site";
 
 export default function Hero() {
   const t = useTranslations("hero");
 
-  const trust = [
-    "ISO 45001 ready",
-    "GDPR compliant",
-    "Multi-site support",
-  ];
+  const trust = t.raw("trust") as string[];
+
+  // Démo en ligne si l'application est publiée, sinon la démo Windows en premier.
+  const primary = APP_URL
+    ? { href: APP_URL, label: t("ctaOnline"), Icon: ArrowRight }
+    : { href: DEMO_DOWNLOAD_URL, label: t("ctaDownload"), Icon: Download };
+  const secondary = APP_URL
+    ? { href: DEMO_DOWNLOAD_URL, label: t("ctaDownload"), Icon: Download }
+    : { href: "#contact", label: t("ctaContact"), Icon: Mail };
 
   return (
     <section className="relative min-h-screen flex items-center overflow-hidden bg-primary">
@@ -66,19 +71,25 @@ export default function Hero() {
             </p>
 
             {/* CTAs */}
-            <div className="flex flex-wrap gap-4 mb-12 animate-fade-up delay-200">
+            <div className="flex flex-wrap gap-4 mb-4 animate-fade-up delay-200">
               <a
-                href="#contact"
+                href={primary.href}
                 className="inline-flex items-center gap-2 bg-secondary hover:bg-secondary-dark text-white font-semibold px-6 py-3 rounded-xl transition-all hover:shadow-lg hover:shadow-secondary/30 hover:-translate-y-0.5"
               >
-                {t("ctaPrimary")}
-                <ArrowRight className="w-4 h-4" />
+                {primary.label}
+                <primary.Icon className="w-4 h-4" />
               </a>
-              <button className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 text-white font-semibold px-6 py-3 rounded-xl transition-all">
-                <Play className="w-4 h-4 fill-white" />
-                {t("ctaSecondary")}
-              </button>
+              <a
+                href={secondary.href}
+                className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 text-white font-semibold px-6 py-3 rounded-xl transition-all"
+              >
+                <secondary.Icon className="w-4 h-4" />
+                {secondary.label}
+              </a>
             </div>
+            <p className="text-white/50 text-sm mb-10 animate-fade-up delay-200">
+              {t("demoNote")}
+            </p>
 
             {/* Trust chips */}
             <div className="flex flex-wrap gap-3 animate-fade-up delay-300">
@@ -103,7 +114,7 @@ export default function Hero() {
                 <div className="flex items-center justify-between mb-6">
                   <div>
                     <p className="text-white/50 text-xs font-medium uppercase tracking-wider">Dashboard HSE</p>
-                    <p className="text-white text-lg font-bold">Vue d'ensemble</p>
+                    <p className="text-white text-lg font-bold">Vue d&apos;ensemble</p>
                   </div>
                   <div className="flex gap-1.5">
                     <div className="w-3 h-3 rounded-full bg-red-400" />
@@ -194,7 +205,7 @@ export default function Hero() {
                     <CheckCircle2 className="w-4 h-4 text-secondary" />
                   </div>
                   <div>
-                    <p className="text-xs text-slate-400">Plans d'action</p>
+                    <p className="text-xs text-slate-400">Plans d&apos;action</p>
                     <p className="text-sm font-bold text-slate-800">8 / 12 clos</p>
                   </div>
                 </div>

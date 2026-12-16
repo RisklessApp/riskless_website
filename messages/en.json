@@ -1,110 +1,134 @@
 {
+  "meta": {
+    "title": "Riskless — HSE software: incidents, occupational risks, risk assessment",
+    "description": "Report and track incidents, compute frequency and severity rates, assess occupational risks and export your risk assessment document. Free Windows demo."
+  },
   "nav": {
     "features": "Features",
     "howItWorks": "How it works",
     "pricing": "Pricing",
     "contact": "Contact",
-    "demo": "Book a demo",
-    "login": "Log in"
+    "demo": "Request a demo",
+    "login": "Sign in"
   },
   "hero": {
-    "badge": "HSE Incident Management",
+    "badge": "HSE software — incidents, risks, compliance",
     "title": "Turn every incident into a",
-    "titleHighlight": "safer tomorrow",
-    "subtitle": "Riskless helps HSE teams declare, track and analyse workplace incidents — with real-time dashboards, Bird's Triangle analysis and automatic action-plan follow-up.",
-    "ctaPrimary": "Start for free",
-    "ctaSecondary": "Watch demo",
-    "trustLabel": "Trusted by HSE professionals"
+    "titleHighlight": "safer workplace",
+    "subtitle": "Riskless helps HSE teams report, analyse and close incidents, assess occupational risks and keep their risk assessment document up to date — with frequency and severity rates, Bird's triangle and action-plan tracking.",
+    "ctaOnline": "Try the online demo",
+    "ctaDownload": "Download the Windows demo",
+    "ctaContact": "Contact us",
+    "demoNote": "Free demo, no sign-up, with sample data.",
+    "trust": [
+      "ISO 45001 audit checklist",
+      "One database per company",
+      "Report incidents offline"
+    ]
   },
   "features": {
-    "badge": "Everything you need",
-    "title": "One platform, complete HSE coverage",
-    "subtitle": "From the first declaration to closure — Riskless gives your team every tool to manage incidents with rigour and efficiency.",
+    "badge": "What the app does",
+    "title": "From the shop floor to the risk assessment, in one place",
+    "subtitle": "From the first report to closure, then on to risk assessment: every module below is available in the app and in the demo.",
     "items": [
       {
-        "title": "Incident declaration",
-        "desc": "Declare any event in under two minutes. Severity, location, witnesses, photos — everything captured from any device."
+        "title": "Incident reporting and tracking",
+        "desc": "Severity, location, photos, 5W2H, 5 Whys and cause tree. Statuses Open → In progress → Under review → Closed, with a completeness check before closing."
       },
       {
-        "title": "Real-time dashboard",
-        "desc": "TF, TG, days without accident, open incidents — your safety KPIs at a glance, updated automatically."
+        "title": "Frequency and severity dashboard",
+        "desc": "Frequency and severity rates computed from your hours worked, lost days, monthly trend and alerts on recent incidents still unhandled."
       },
       {
-        "title": "Bird's Triangle",
-        "desc": "Visualise your incident pyramid and compare actual counts to the theoretical 1:10:30:600 Bird ratio to spot under-reporting."
+        "title": "Bird's triangle",
+        "desc": "Your incidents sorted by tier and compared with the theoretical 1:10:30:600 ratio, to spot under-reporting of near misses."
       },
       {
         "title": "Action plans",
-        "desc": "Assign corrective actions, set deadlines and track progress. Overdue plans are flagged automatically."
+        "desc": "Corrective actions with an owner and a due date, created in one click from the 5 Whys. Overdue actions stand out on their own."
+      },
+      {
+        "title": "Occupational risks and risk assessment",
+        "desc": "Probability × severity scoring on a grid you can adapt, risks grouped by family, process and work unit, risk assessment document (DUER) exported as PDF."
+      },
+      {
+        "title": "French AT/MP form and reports",
+        "desc": "Work-accident declaration (CERFA AT/MP) prefilled from the incident, incident sheet and monthly HSE report exported as PDF."
+      },
+      {
+        "title": "On-site QR codes",
+        "desc": "One QR code per location: scanning it fills in the report form with the location and the equipment."
       },
       {
         "title": "Regulatory watch",
-        "desc": "Never miss a compliance deadline. Track regulatory texts and get alerts before due dates arrive."
+        "desc": "Track applicable texts and their compliance deadlines, plus health and safety news from the French official sites travail-emploi.gouv.fr and service-public.fr."
       },
       {
-        "title": "Safety cross",
-        "desc": "A visual calendar of your month's safety status — green days for zero incidents, coloured days for events."
+        "title": "ISO company setup",
+        "desc": "ISO scope (45001, 14001…), business units and buildings, SWOT, interested parties, Crosby turtle and audits with an ISO 45001 checklist."
       }
     ]
   },
   "howItWorks": {
-    "badge": "Simple process",
-    "title": "Up and running in minutes",
-    "subtitle": "No complex setup. Your team can start declaring incidents on day one.",
+    "badge": "Day to day",
+    "title": "Report, analyse, act",
+    "subtitle": "The same flow for every event, from the first report to closure.",
     "steps": [
       {
         "step": "01",
-        "title": "Declare",
-        "desc": "Any team member can report an incident in seconds — from the field, on any device. Severity, location, description and photos all in one form."
+        "title": "Report",
+        "desc": "A team member reports the event from the Windows app or the browser, or by scanning the location's QR code. Without network, the report is sent as soon as the connection is back."
       },
       {
         "step": "02",
         "title": "Analyse",
-        "desc": "Your dashboard updates instantly. Track trends, compare months, identify high-risk locations and monitor your Bird Triangle ratio."
+        "desc": "5W2H, 5 Whys and cause tree. The dashboard, Bird's triangle and the frequency and severity rates update with every report."
       },
       {
         "step": "03",
         "title": "Act",
-        "desc": "Create corrective action plans, assign owners and deadlines. Riskless follows up automatically and alerts you when actions are overdue."
+        "desc": "Corrective actions are assigned with a due date and tracked until the incident is closed. The AT/MP form and the monthly report come out as PDF."
       }
     ]
   },
   "stats": {
-    "title": "Built for teams that take safety seriously",
+    "title": "In practice",
     "items": [
-      { "value": "2 min", "label": "Average declaration time" },
-      { "value": "100%", "label": "Audit-ready traceability" },
-      { "value": "−40%", "label": "Time spent on reporting" },
-      { "value": "Real-time", "label": "KPI dashboard updates" }
+      { "value": "6", "label": "roles, from administrator to occupational physician, each with its own rights" },
+      { "value": "1", "label": "separate database for each client company" },
+      { "value": "4", "label": "PDF documents: risk assessment, AT/MP form, incident sheet, monthly report" },
+      { "value": "Offline", "label": "reports are queued and sent when the network is back" }
     ]
   },
   "demo": {
-    "badge": "See it in action",
-    "title": "A dashboard your team will actually use",
-    "subtitle": "Clean, fast and built for daily use on desktop and tablet. No training required.",
-    "tabs": ["Dashboard", "Incident list", "Bird's Triangle", "Action plans"]
+    "badge": "Preview",
+    "title": "The screens your team will use",
+    "subtitle": "Windows app and web browser. Illustrative preview below; the demo contains the real app with sample data.",
+    "tabs": ["Dashboard", "Incident list", "Bird's triangle", "Action plans"],
+    "preview": "Riskless — preview"
   },
   "pricing": {
-    "badge": "Transparent pricing",
-    "title": "Plans that grow with your team",
-    "subtitle": "No hidden fees. Cancel anytime.",
+    "badge": "Pricing",
+    "title": "A plan for the size of your team",
+    "subtitle": "Every plan gives access to the full app. They differ by number of users and level of support.",
     "monthly": "Monthly",
     "annual": "Annual",
-    "annualSave": "Save 20%",
-    "popular": "Most popular",
-    "ctaStart": "Get started",
-    "ctaContact": "Contact sales",
+    "annualSave": "−20%",
+    "perMonth": "/mo",
+    "currency": "€{price}",
+    "popular": "Recommended",
+    "ctaStart": "Request access",
+    "ctaContact": "Contact us",
     "plans": [
       {
         "name": "Starter",
         "price": "49",
         "priceAnnual": "39",
-        "desc": "Perfect for small teams getting started with HSE tracking.",
+        "desc": "To get started with HSE tracking on one site.",
         "features": [
           "Up to 5 users",
-          "Unlimited incidents",
-          "Dashboard & KPIs",
-          "Action plans",
+          "The whole app: incidents, risks, risk assessment, actions",
+          "A dedicated database",
           "Email support"
         ]
       },
@@ -112,14 +136,10 @@
         "name": "Professional",
         "price": "149",
         "priceAnnual": "119",
-        "desc": "For growing companies that need advanced analysis and compliance tools.",
+        "desc": "For teams spread across several departments or buildings.",
         "features": [
           "Up to 25 users",
           "Everything in Starter",
-          "Bird's Triangle analysis",
-          "Regulatory watch",
-          "Safety cross calendar",
-          "CSV export",
           "Priority support"
         ],
         "popular": true
@@ -128,80 +148,59 @@
         "name": "Enterprise",
         "price": "Custom",
         "priceAnnual": "Custom",
-        "desc": "For large organisations with complex HSE requirements.",
+        "custom": true,
+        "desc": "For organisations with specific needs.",
         "features": [
           "Unlimited users",
           "Everything in Professional",
-          "Multi-site management",
-          "SSO & custom roles",
-          "API access",
-          "Dedicated onboarding",
-          "SLA guarantee"
+          "Help with setting up",
+          "Terms tailored to your organisation"
         ]
       }
     ]
   },
-  "testimonials": {
-    "badge": "What teams say",
-    "title": "HSE professionals love Riskless",
-    "items": [
-      {
-        "quote": "We went from Excel spreadsheets to a fully digital HSE process in one week. The Bird's Triangle alone justified the switch.",
-        "name": "Marie L.",
-        "role": "HSE Manager",
-        "company": "Industrial Group"
-      },
-      {
-        "quote": "Action plan tracking used to take hours every week. With Riskless it's automated — I only intervene when something is overdue.",
-        "name": "Thomas R.",
-        "role": "Safety Officer",
-        "company": "Construction & BTP"
-      },
-      {
-        "quote": "The dashboard is exactly what we present to management every month. Clean, credible and always up to date.",
-        "name": "Sophie M.",
-        "role": "HSE Director",
-        "company": "Manufacturing"
-      }
-    ]
-  },
   "contact": {
-    "badge": "Get in touch",
-    "title": "Ready to make your workplace safer?",
-    "subtitle": "Book a 30-minute demo with our team or send us a message. We'll get back to you within 24 hours.",
+    "badge": "Contact us",
+    "title": "Let's talk about your HSE challenges",
+    "subtitle": "A question, a guided demo, a tailored offer: write to us.",
     "form": {
       "name": "Full name",
       "company": "Company",
       "email": "Work email",
       "employees": "Number of employees",
-      "message": "Tell us about your HSE challenges",
-      "submit": "Send message",
-      "sending": "Sending…",
-      "success": "Message sent! We'll be in touch shortly.",
+      "message": "Describe your HSE challenges",
+      "submit": "Prepare the email",
+      "note": "The button opens your email app with the message ready to send. Nothing is stored on this site.",
+      "success": "Your email app is opening with the message ready to send.",
+      "fallback": "Nothing opened? Write directly to",
+      "again": "Edit the message",
+      "subject": "Riskless enquiry — {company}",
       "employeesOptions": ["1–10", "11–50", "51–200", "201–1000", "1000+"]
     },
-    "info": [
-      { "label": "Response time", "value": "Within 24 hours" },
-      { "label": "Demo duration", "value": "30 minutes" },
-      { "label": "No commitment", "value": "Free trial included" }
-    ]
+    "pending": {
+      "title": "Write to us",
+      "text": "Our contact address will be shown here soon. In the meantime, the Windows demo lets you explore the whole app.",
+      "download": "Download the Windows demo"
+    },
+    "info": {
+      "email": { "label": "Contact", "value": "By email, directly with the team" },
+      "download": { "label": "Windows demo", "value": "Free, no sign-up, sample data" },
+      "online": { "label": "Online demo", "value": "Your own copy for 2 hours" }
+    }
   },
   "footer": {
     "tagline": "Making workplaces safer, one incident at a time.",
     "product": "Product",
-    "company": "Company",
-    "legal": "Legal",
+    "resources": "Demo and contact",
     "links": {
       "features": "Features",
       "pricing": "Pricing",
-      "changelog": "Changelog",
-      "about": "About",
-      "blog": "Blog",
-      "careers": "Careers",
-      "privacy": "Privacy policy",
-      "terms": "Terms of service",
-      "security": "Security"
+      "changelog": "What's new",
+      "download": "Download the Windows demo",
+      "online": "Online demo",
+      "contact": "Contact"
     },
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "builtFor": "Built for HSE professionals"
   }
 }
